@@ -1,0 +1,25 @@
+# Generated outputs
+/output/*
+!/output/.gitkeep
+
+# Input project zips are NOT committed by default (they are often large and may
+# contain unpublished work). Remove the next two lines if you WANT to commit a
+# zip as a shareable example, then `git add -f input/.../your.zip`.
+input/**/*.zip
+input/**/__MACOSX/
+
+# macOS / editor cruft
+.DS_Store
+*.swp
+
+# Stray LaTeX build artifacts (in case anyone runs in-tree)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.toc
